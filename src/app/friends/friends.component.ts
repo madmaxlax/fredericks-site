@@ -34,10 +34,11 @@ export class FriendsComponent {
       blurb: 'Glassblowing studio and gallery at Clipper Mill, with workshops and events.',
     },
     {
-      name: 'Woodberry Kitchen',
-      url: 'https://www.woodberrykitchen.com',
-      logo: 'assets/friends/woodberry-kitchen.webp',
-      blurb: 'Restaurant and event space in Woodberry, built around Chesapeake farms and makers.',
+      name: 'Housewerks Salvage',
+      url: 'https://housewerkssalvage.com',
+      logo: 'assets/friends/housewerks-salvage.webp',
+      blurb:
+        "Ben Riddleberger's architectural salvage and artifacts shop in Bayard Station, Pigtown.",
     },
     {
       name: 'Cross Street Partners',
